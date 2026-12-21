@@ -1,0 +1,40 @@
+# ARA 3085 · Dreamer · Prophecies — local-first, no build step
+
+# Dependencies (none required; ignore if installed locally)
+node_modules/
+
+# Logs and runtime data
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Coverage and test output
+coverage/
+.nyc_output/
+
+# Build / export artefacts
+dist/
+build/
+out/
+*.tgz
+
+# Local environment and secrets — never commit
+.env
+.env.*
+!.env.example
+
+# Personal dream journals and local exports
+*.local.md
+dreams/
+exports/
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
